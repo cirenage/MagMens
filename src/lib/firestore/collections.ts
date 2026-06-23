@@ -1,0 +1,20 @@
+
+export const COLLECTIONS = {
+  SITE_SETTINGS: 'siteSettings',
+  BRANDING: 'brandingSettings',
+  HERO_SLIDES: 'heroSlides',
+  PROGRAMMES: 'programmes',
+  CAMPAIGNS: 'campaigns',
+  DONATIONS: 'donations',
+  DONORS: 'donors',
+  IMPACT_STATS: 'impactStats',
+  IMPACT_STORIES: 'impactStories',
+  NEWS: 'newsPosts',
+  EVENTS: 'events',
+  VOLUNTEER_APPLICATIONS: 'volunteerApplications',
+  CONTACT_MESSAGES: 'contactMessages',
+  NEWSLETTER_SUBSCRIBERS: 'newsletterSubscribers',
+  SOCIAL_POSTS: 'socialPosts',
+  ADMINS: 'admins',
+  AUDIT_LOGS: 'auditLogs',
+};

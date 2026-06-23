@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-main",
+      "description": "Children in a bright classroom smiling",
+      "imageUrl": "https://picsum.photos/seed/magmens-hero/1920/1080",
+      "imageHint": "education children"
+    },
+    {
+      "id": "food-security",
+      "description": "Healthy food distribution to families",
+      "imageUrl": "https://picsum.photos/seed/magmens-food/800/600",
+      "imageHint": "food charity"
+    },
+    {
+      "id": "education-support",
+      "description": "Child writing in a notebook in a classroom",
+      "imageUrl": "https://picsum.photos/seed/magmens-edu/800/600",
+      "imageHint": "school child"
+    },
+    {
+      "id": "impact-story-1",
+      "description": "A happy family receiving support",
+      "imageUrl": "https://picsum.photos/seed/impact1/600/400",
+      "imageHint": "happy family"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Community outreach activity",
+      "imageUrl": "https://picsum.photos/seed/gallery1/800/600",
+      "imageHint": "community volunteer"
+    }
+  ]
 }
